@@ -1,0 +1,1 @@
+Nahraj index.html na libovolný statický hosting. Veřejní návštěvníci pouze prohlížejí. Správa: PIN 1234. Data této jednoduché verze se ukládají lokálně v prohlížeči správce.
